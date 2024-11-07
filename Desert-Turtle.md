@@ -26,8 +26,10 @@ Desert Turtles are passive creatures that spend most of their time basking in th
 ## Diet
 Desert Turtles are herbivores and primarily feed on cactus.
 
-## Breeding
-To breed Desert Turtles, you must feed them cactus. Once they are hearts, they will mate and lay 1-4 eggs in the sand. Watch out! If any entity(including the player and excluding the turtles) jump or stay on top of the eggs they will break.
+## Breeding ![desert_turtle_egg](https://github.com/user-attachments/assets/93012f95-c4e3-422d-bda7-aed10ca4e55a)
+
+To breed Desert Turtles, you must feed them cactus. Once they are hearts, they will mate and lay 1-4 eggs in the sand. Watch out! If any entity(including the player and excluding the turtles) jump or stay on top of the eggs they will break. 
+And the eggs are collectable with silk touch only.
 
 # Desert Turtle Scute:
 Desert Turtle Scute
