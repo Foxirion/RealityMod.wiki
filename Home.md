@@ -1,1 +1,5 @@
-Welcome to the RealityMod wiki!
+
+![rm_wiki_logo](https://github.com/user-attachments/assets/a0a83209-6c42-46a5-bb58-44d9decd85a9)
+
+### Welcome to the RealityMod Wiki! Let's get lost in the rabbit hole together. Find your way through this crazy mod with our helpful guides.
+(THE WIKI IS IN WORKING. PLEASE REMEMBER THAT)
