@@ -1,3 +1,0 @@
-### Desert Turtle
-### Oasis
-### Palm
