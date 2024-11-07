@@ -30,10 +30,10 @@ To breed Desert Turtles, you must feed them cactus. Once they are hearts, they w
 Desert Turtle Scute
 Short Description: The Desert Turtle Scute is a rare item obtained from adult Desert Turtles. It is a key ingredient in crafting specific items.
 
-## Obtaining:
+## Obtaining
 _**Natural Drop**_: Baby Desert Turtles drop Desert Turtle Scute upon reaching maturity.
 
-## Usage:
+## Usage
 The primary use(and for now, the only use) of Desert Turtle Scute is in crafting the Desert Turtle Shell Helmet.
 
 ## Desert Turtle Shell
