@@ -1,4 +1,5 @@
-# Desert Turtle ‐ Entity
+# Desert Turtle ‐ Entity 
+
 ## General Information
 _**Name**_: Desert Turtle
 
@@ -16,6 +17,8 @@ _**Special Drops**_:
 
 ## Appearance
 The Desert Turtle is a medium-sized reptile with a hard, brown shell. Its underside is a lighter shade of green. It has webbed feet and a short tail. It is very similar with the Sea Turtle.
+
+![Desert Turtle](https://github.com/user-attachments/assets/82cd203b-5a87-4f73-8197-6ae658d3c729)
 
 ## Behavior
 Desert Turtles are passive creatures that spend most of their time basking in the sun near Oases. They are slow-moving enjoying the sun.
