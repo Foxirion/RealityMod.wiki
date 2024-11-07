@@ -1,4 +1,4 @@
-# Desert Turtle
+# Desert Turtle ‐ Entity
 ## General Information
 _**Name**_: Desert Turtle
 
