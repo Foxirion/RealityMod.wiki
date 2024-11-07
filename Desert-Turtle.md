@@ -1,0 +1,49 @@
+# Desert Turtle
+## General Information
+_**Name**_: Desert Turtle
+
+_**Type**_: Passive Mob
+
+_**Biome**_: Desert
+
+_**Spawning**_: 2 per Oasis
+
+_**Drops**_: Cactus
+
+_**Special Drops**_:
+- Desert Turtle Scute: Dropped by baby Desert Turtles upon reaching maturity.
+- Dead Bush: Dropped when a Desert Turtle is struck by lightning.
+
+## Appearance
+The Desert Turtle is a medium-sized reptile with a hard, brown shell. Its underside is a lighter shade of green. It has webbed feet and a short tail. It is very similar with the Sea Turtle.
+
+## Behavior
+Desert Turtles are passive creatures that spend most of their time basking in the sun near Oases. They are slow-moving enjoying the sun.
+
+## Diet
+Desert Turtles are herbivores and primarily feed on cactus.
+
+## Breeding
+To breed Desert Turtles, you must feed them cactus. Once they are hearts, they will mate and lay 1-4 eggs in the sand. Watch out! If any entity(including the player and excluding the turtles) jump or stay on top of the eggs they will break.
+
+# Desert Turtle Scute:
+Desert Turtle Scute
+Short Description: The Desert Turtle Scute is a rare item obtained from adult Desert Turtles. It is a key ingredient in crafting specific items.
+
+## Obtaining:
+_**Natural Drop**_: Baby Desert Turtles drop Desert Turtle Scute upon reaching maturity.
+
+## Usage:
+The primary use(and for now, the only use) of Desert Turtle Scute is in crafting the Desert Turtle Shell Helmet.
+
+## Desert Turtle Shell
+_**Description**_: A sturdy helmet crafted from 5 Desert Turtle Scutes.
+
+_**Effects**_:
+- Resistance I: Reduces incoming damage.
+- Post-Damage Effect: After taking damage, the helmet grants an additional 5 seconds of Resistance I.
+- Cooldown: A 30-second cooldown period after the post-damage effect.
+
+_**Crafting Recipe**_:
+
+![turtle_helmet](https://github.com/user-attachments/assets/8a8a0b13-9113-4773-a967-10bc74083600)
