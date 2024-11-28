@@ -41,14 +41,15 @@ _**Natural Drop**_: Baby Desert Turtles drop Desert Turtle Scute upon reaching m
 ## Usage
 The primary use(and for now, the only use) of Desert Turtle Scute is in crafting the Desert Turtle Shell Helmet.
 
-## Desert Turtle Shell
-_**Description**_: A sturdy helmet crafted from 5 Desert Turtle Scutes.
+# Desert Turtle Shell
+## _**Description**_: 
+A sturdy helmet crafted from 5 Desert Turtle Scutes.
 
-_**Effects**_:
+## _**Effects**_:
 - Resistance I: Reduces incoming damage.
 - Post-Damage Effect: After taking damage, the helmet grants an additional 5 seconds of Resistance I.
 - Cooldown: A 30-second cooldown period after the post-damage effect.
 
-_**Crafting Recipe**_:
+## _**Crafting Recipe**_:
 
 ![turtle_helmet](https://github.com/user-attachments/assets/8a8a0b13-9113-4773-a967-10bc74083600)
