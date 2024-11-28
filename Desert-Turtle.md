@@ -7,7 +7,7 @@ _**Type**_: Passive Mob
 
 _**Biome**_: Desert
 
-_**Spawning**_: 2 per Oasis
+_**Spawning**_: 2 per [Oasis](https://github.com/Foxirion/RealityMod/wiki/Oasis-&-Oasis-Clay)
 
 _**Drops**_: Cactus
 
@@ -31,25 +31,26 @@ Desert Turtles are herbivores and primarily feed on cactus.
 To breed Desert Turtles, you must feed them cactus. Once they are hearts, they will mate and lay 1-4 eggs in the sand. Watch out! If any entity(including the player and excluding the turtles) jump or stay on top of the eggs they will break. 
 And the eggs are collectable with silk touch only.
 
-# Desert Turtle Scute:
-Desert Turtle Scute
-Short Description: The Desert Turtle Scute is a rare item obtained from adult Desert Turtles. It is a key ingredient in crafting specific items.
+# Desert Turtle Scute
+## Description 
+The Desert Turtle Scute is a rare item obtained from adult Desert Turtles. It is a key ingredient in crafting specific items.
 
 ## Obtaining
-_**Natural Drop**_: Baby Desert Turtles drop Desert Turtle Scute upon reaching maturity.
+_**Natural Drop**_ Baby Desert Turtles drop Desert Turtle Scute upon reaching maturity.
 
 ## Usage
 The primary use(and for now, the only use) of Desert Turtle Scute is in crafting the Desert Turtle Shell Helmet.
 
 # Desert Turtle Shell
-## _**Description**_: 
+## _**Description**_
 A sturdy helmet crafted from 5 Desert Turtle Scutes.
 
-## _**Effects**_:
+## _**Effects**_
 - Resistance I: Reduces incoming damage.
 - Post-Damage Effect: After taking damage, the helmet grants an additional 5 seconds of Resistance I.
 - Cooldown: A 30-second cooldown period after the post-damage effect.
 
-## _**Crafting Recipe**_:
+## _**Crafting Recipe**_
 
-![turtle_helmet](https://github.com/user-attachments/assets/8a8a0b13-9113-4773-a967-10bc74083600)
+![turtle_shell](https://github.com/user-attachments/assets/5bcba7a1-25fc-4887-bdc1-985b3b6c48e1)
+
