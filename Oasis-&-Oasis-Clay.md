@@ -82,7 +82,7 @@ To uncover the hidden treasure, players must excavate beneath the surface of the
       <td>Uncommon (2)</td>
     </tr>
     <tr>
-      <td>Oasis Clay Block</td>
+      <td>Oasis Clay</td>
       <td>RealityMod</td>
       <td>Rare (1)</td>
       <td>Common (1)</td>
@@ -106,3 +106,22 @@ To uncover the hidden treasure, players must excavate beneath the surface of the
 The Oasis is a tranquil haven, offering a peaceful respite from the harsh desert environment. While it's generally safe, players may encounter some friendly aquatic creatures:
 - **Tropical Fish**: These colorful fish swim in the Oasis's waters, adding a splash of life to the serene setting.
 - **[Desert Turtles](https://github.com/Foxirion/RealityMod/wiki/Desert-Turtle)**: These slow-moving reptiles can be found basking in the sun on the shores of the Oasis.
+
+
+# Oasis Clay
+## Description
+Oasis Clay is a unique type of clay found within the Oasis. It offers improved crafting properties compared to regular clay, yielding double the output when smelted.
+
+## Drops and Recipes
+### _**Block Breaking**_
+
+Breaking an Oasis Clay block without the Silk Touch enchantment will drop 4 Oasis Clay Balls.
+### _**Smelting**_
+
+1x Oasis Clay → 2x Terracotta
+
+1x Oasis Clay Ball → 2x Brick
+
+### _**Crafting**_
+
+![oasis_clay](https://github.com/user-attachments/assets/7395ced5-3517-4415-b420-9a01c08c28af)
