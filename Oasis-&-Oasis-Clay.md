@@ -107,6 +107,18 @@ The Oasis is a tranquil haven, offering a peaceful respite from the harsh desert
 - **Tropical Fish**: These colorful fish swim in the Oasis's waters, adding a splash of life to the serene setting.
 - **[Desert Turtles](https://github.com/Foxirion/RealityMod/wiki/Desert-Turtle)**: These slow-moving reptiles can be found basking in the sun on the shores of the Oasis.
 
+## Version changes
+Oasis Update Log
+<table>
+  <tr>
+    <th>Mod Version</th>
+    <th>Oasis Updates</th>
+  </tr>
+  <tr>
+    <td>0.0.1a</td>
+    <td>Initial release of the Oasis Structure.</td>
+  </tr>
+</table>
 
 # Oasis Clay
 ## Description
@@ -125,3 +137,16 @@ Breaking an Oasis Clay block without the Silk Touch enchantment will drop 4 Oasi
 ### _**Crafting**_
 
 ![oasis_clay](https://github.com/user-attachments/assets/7395ced5-3517-4415-b420-9a01c08c28af)
+
+## Version changes
+Oasis Clay Update Log
+<table>
+  <tr>
+    <th>Mod Version</th>
+    <th>Oasis Clay Block & Ball Updates</th>
+  </tr>
+  <tr>
+    <td>0.0.1a</td>
+    <td>Initial release of the Oasis Clay Block and Oasis Clay Ball items.</td>
+  </tr>
+</table>
