@@ -7,7 +7,7 @@ _**Type**_: Passive Mob
 
 _**Biome**_: Desert
 
-_**Spawning**_: 2 per [Oasis](https://github.com/Foxirion/RealityMod/wiki/Oasis-&-Oasis-Clay)
+_**Spawning**_: 2 per [Oasis](https://github.com/Foxirion/RealityMod/wiki/Oasis-&-Oasis-Clay) and medium-rare spawning normally in desert
 
 _**Drops**_: Cactus
 
