@@ -31,6 +31,24 @@ Desert Turtles are herbivores and primarily feed on cactus.
 To breed Desert Turtles, you must feed them cactus. Once they are hearts, they will mate and lay 1-4 eggs in the sand. Watch out! If any entity(including the player and excluding the turtles) jump or stay on top of the eggs they will break. 
 And the eggs are collectable with silk touch only.
 
+
+## Version changes
+Desert Turtle Update Log:
+    <table>
+        <tr>
+            <th>Mod Version</th>
+            <th>Desert Turtle Updates</th>
+        </tr>
+        <tr>
+            <td>0.0.1a</td>
+            <td>Initial release of the Desert Turtle. They can only be found in pairs within Oasis biomes.</td>
+        </tr>
+        <tr>
+            <td>0.0.2b</td>
+            <td>Desert Turtles now spawn solitarily in desert biomes. Their spawn rate is set to "medium-rare", which means they are less common than other desert mobs but still can be found regularly.</td>
+        </tr>
+    </table>
+
 # Desert Turtle Scute
 ## Description 
 The Desert Turtle Scute is a rare item obtained from adult Desert Turtles. It is a key ingredient in crafting specific items.
