@@ -59,6 +59,19 @@ _**Natural Drop**_ Baby Desert Turtles drop Desert Turtle Scute upon reaching ma
 ## Usage
 The primary use(and for now, the only use) of Desert Turtle Scute is in crafting the Desert Turtle Shell Helmet.
 
+## Version changes
+Desert Turtle Scute Update Log:
+<table>
+  <tr>
+    <th>Mod Version</th>
+    <th>Desert Turtle Scute Updates</th>
+  </tr>
+  <tr>
+    <td>0.0.1a</td>
+    <td>Initial release of the Desert Turtle Scute item.</td>
+  </tr>
+</table>
+
 # Desert Turtle Shell
 ## _**Description**_
 A sturdy helmet crafted from 5 Desert Turtle Scutes.
@@ -71,4 +84,22 @@ A sturdy helmet crafted from 5 Desert Turtle Scutes.
 ## _**Crafting Recipe**_
 
 ![turtle_shell](https://github.com/user-attachments/assets/5bcba7a1-25fc-4887-bdc1-985b3b6c48e1)
+
+## Version changes
+Desert Turtle Shell Update Log:
+
+<table>
+  <tr>
+    <th>Mod Version</th>
+    <th>Desert Turtle Shell Updates</th>
+  </tr>
+  <tr>
+    <td>0.0.1a</td>
+    <td>Initial release of the Desert Turtle Shell helmet.</td>
+  </tr>
+  <tr>
+    <td>0.0.2a (Forge 1.20.1)</td>
+    <td>Fixed the effects of the Desert Turtle Shell helmet to match the Neoforge version.</td>
+  </tr>
+</table>
 
