@@ -120,9 +120,9 @@ Adds 0.15% composting progress.
 ## Palm Planks
 
 ### Obtaining
-Crafted from 1 Palm Log.
+Craft 4 from 1 Palm Log/Wood/Stripped(log or wood).
 
-[I will provide the crafting soon]
+![plank_craft_gif](https://github.com/user-attachments/assets/dd2c0aeb-8a8c-45ef-a4fe-1a6f80c44eb5)
 
 ## Palm Slab
 
